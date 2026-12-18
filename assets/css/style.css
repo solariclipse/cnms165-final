@@ -10,7 +10,7 @@
 /* Containers & Blocks */
 
 body {
-    background: linear-gradient(to bottom, #ac6868, #925a35) no-repeat;
+    background: linear-gradient(to bottom, #a55353, #925935) no-repeat;
     width: 80%;
     margin: 3% auto;
 }
@@ -34,7 +34,7 @@ section {
     width: 70%;
     background: url(../images/sun_bg.svg) no-repeat top right,
                 linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
-    padding: 20px;
+    padding: 25px 35px;
     margin: 0;
     margin-bottom: 20%;
     border-radius: 25px;
@@ -48,6 +48,10 @@ footer {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
+}
+
+form {
+    padding-top: 25px;
 }
 
 hr {
@@ -111,7 +115,7 @@ h3 {
     padding-left: 1.5em;
 }
 
-p {
+p, label {
     font-family: "Lexend", sans-serif;
     color: #3d0306;
 }
@@ -129,6 +133,14 @@ a:hover {
 
 footer a {
     font-size: 1.25em;
+}
+
+input {
+    margin-bottom: 20px;
+}
+
+selection {
+    margin-bottom: 20px;
 }
 
 /* End Inline */
