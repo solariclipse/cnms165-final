@@ -10,43 +10,34 @@
 /* Containers & Blocks */
 
 body {
-    background-image: linear-gradient(to bottom, #ac6868, #925a35);
+    background: linear-gradient(to bottom, #ac6868, #925a35) no-repeat;
     width: 80%;
-    margin: 2% auto;
+    margin: 3% auto;
 }
 
 header {
     background-image: linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
-    padding: 25px;
+    padding: 10px 25px 25px 25px;
     border: 2px solid #F3D4BAaa;
     border-radius: 50px 15px;
-    float: left;
-    width: 27.5%;
+    width: auto;
 }
 
 aside {
     float: left;
     width: 27.5%;
-    position: relative;
-    bottom: 250px;
     margin-top: 0;
 }
 
-div div:not(#zen-supporting, .wrapper) {
-    background: url(assets/images/sun_bg.svg) no-repeat top right,
-                linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
-    padding: 20px;
-    margin: 20px 0 0;
-    border-radius: 25px;
-}
-
-section > div:not(footer), #zen-supporting {
+section {
     float: right;
     width: 70%;
-}
-
-div.summary {
-    margin-bottom: 50px;
+    background: url(../images/sun_bg.svg) no-repeat top right,
+                linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
+    padding: 20px;
+    margin: 0;
+    margin-bottom: 20%;
+    border-radius: 25px;
 }
 
 footer {
@@ -59,14 +50,34 @@ footer {
     justify-content: space-evenly;
 }
 
+hr {
+    color: #851824;
+    border: 1px dashed;
+    margin-right: 50%;
+}
+
 ul {
     list-style: none;
-    padding-left: 10%;
-    line-height:1.75em;
+    padding-left: 5%;
 }
 
 li {
     font-family: "Lexend", sans-serif;
+}
+
+nav ul {
+    padding: 0;
+}
+
+nav li {
+    background-color: #412318;
+    border-radius: 5px 50px 50px 5px;
+    margin: 10px 0;
+    padding: 20px;
+}
+
+nav a {
+    color: #f3d4ba;
 }
 
 /* End Containers & Blocks */
@@ -87,16 +98,13 @@ h1 {
 
 h2 {
     text-transform: lowercase;
-    font-weight: normal;
-    font-style: italic;
     color: #851824;
     font-size: 1.25em;
-    margin: 5% 0;
 }
 
 h3 {
     color: #5f0f18;
-    background-image: url(assets/images/info.svg);
+    background-image: url(../images/info.svg);
     background-position: center left;
     background-repeat: no-repeat;
     background-size: 1.25em;
@@ -141,11 +149,11 @@ footer a {
         width: 100%;
         top: 0;
     }
-    section > div:not(footer), #zen-supporting {
+    section {
         width: 100%;
     }
-    .design-selection {
-        margin-top: 0;
+    hr {
+        width: 100%;
     }
 }
 
