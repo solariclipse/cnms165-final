@@ -21,7 +21,10 @@
       		</nav>
     	</aside>
 		<main>
-			<section style="margin-bottom: 1%">
+			<section id="button-container">
+				<h2><i class="fa-regular fa-sun"></i> look at the cool stuff i draw sometimes! check back regularly</h2>
+				<h3>last updated: 12/19/2026</h3>
+				<hr>
 				<button onclick="change('sketches')">Sketches & WIP</button>
 				<button onclick="change('baseColor')">Base Colors/Stickers</button>
 				<button onclick="change('bg')">Backgrounds</button>
@@ -33,8 +36,14 @@
 					<img src="assets/images/Sketches, Doodles, and WIPs/u-1196 redesign.png">
 				</div>
 				<div id="baseColor" class="gallery">
-				</div>
-				<div id="fullRender" class="gallery">
+					<img src="assets/images/Stickers/patrick_sticker.png">
+					<img src="assets/images/Stickers/patrick_sticker_happy.png">
+					<img src="assets/images/Stickers/plankton_sticker.png">
+					<img src="assets/images/Stickers/plankton_sticker_happy.png">
+					<img src="assets/images/Stickers/spongebob_sticker.png">
+					<img src="assets/images/Stickers/spongebob_sticker_happy.png">
+					<img src="assets/images/Stickers/squidward_sticker.png">
+					<img src="assets/images/Stickers/squidward_sticker_happy.png">
 				</div>
 				<!-- shown by default ? -->
 				<div id="bg" class="gallery">
@@ -52,7 +61,6 @@
 			</section>
 		</main>
 		
-		
 		<!-- for buttons :D -->
 		<script>
 			const galleries = document.querySelectorAll(".gallery");
@@ -61,7 +69,6 @@
 				for (let index = 0; index < galleries.length; index++) {
 					galleries[index].style.display = "none";
 				};
-				
 				document.getElementById(resultId).style.display = "block";
 			};
 		</script>

@@ -79,26 +79,31 @@ nav li {
     border-radius: 5px 50px 50px 5px;
     margin: 10px 0;
     padding: 20px;
+    cursor: pointer;
 }
 
 nav a {
     color: #f3d4ba;
 }
 
+#button-container {
+    margin-bottom: 2%;
+}
+
 #gallery-container {
     overflow-x: scroll;
     white-space: nowrap;
-}
-
-.gallery {
-    max-width: 80%;
-    margin: 5%;
+    padding: 5%;
 }
 
 .gallery img {
     max-height: 500px;
     background-color: #41231850;
     padding: 5px;
+}
+
+#sketches, #baseColor, #fullBody {
+    display: none;
 }
 
 /* End Containers & Blocks */
@@ -135,6 +140,7 @@ h3 {
 p, label {
     font-family: "Lexend", sans-serif;
     color: #3d0306;
+    width: 50%;
 }
 
 label {
@@ -172,6 +178,7 @@ select {
 button {
     background-color: #412318;
     color: #f3d4ba;
+    margin: 20px 5px;
     padding: 20px 30px;
     border: none;
     border-radius: 50px;
@@ -203,6 +210,28 @@ button {
     }
     hr {
         width: 100%;
+    }
+    p {
+        width: 100%;
+    }
+    nav li {
+        border-radius: 50px;
+    }
+    textarea {
+        max-width: 100%;
+    }
+    #gallery-container {
+        overflow-y: scroll;
+    }
+    .gallery img {
+        max-height: auto;
+        max-width: 95%;
+        display: block;
+        margin: 5% auto;
+    }
+    button {
+        width: 100%;
+        display: block;
     }
 }
 
