@@ -21,8 +21,49 @@
       		</nav>
     	</aside>
 		<main>
-			<section>
+			<section style="margin-bottom: 1%">
+				<button onclick="change('sketches')">Sketches & WIP</button>
+				<button onclick="change('baseColor')">Base Colors/Stickers</button>
+				<button onclick="change('bg')">Backgrounds</button>
+				<button onclick="change('fullBody')">Full Bodies</button>
+			</section>
+			<section id="gallery-container">
+				<div>
+				<div id="sketches" class="gallery">
+					<img src="assets/images/Sketches, Doodles, and WIPs/u-1196 redesign.png">
+				</div>
+				<div id="baseColor" class="gallery">
+				</div>
+				<div id="fullRender" class="gallery">
+				</div>
+				<!-- shown by default ? -->
+				<div id="bg" class="gallery">
+					<img src="assets/images/Full Backgrounds/sayori redraw.png">
+					<img src="assets/images/Full Backgrounds/peak_zombie.png">
+					<img src="assets/images/Full Backgrounds/spongebob bliss alt.png">
+					<img src="assets/images/Full Backgrounds/kk_1.png">
+				</div>
+				<div id="fullBody" class="gallery">
+					<img src="assets/images/Transparent Fullbodies/kasai_fullbody.png">
+					<img src="assets/images/Transparent Fullbodies/yuni_fullbody.png">
+					<img src="assets/images/Transparent Fullbodies/hana_ref.png">
+					<img src="assets/images/Transparent Fullbodies/jules_ref.png">
+				</div>
 			</section>
 		</main>
+		
+		
+		<!-- for buttons :D -->
+		<script>
+			const galleries = document.querySelectorAll(".gallery");
+
+			function change(resultId) {
+				for (let index = 0; index < galleries.length; index++) {
+					galleries[index].style.display = "none";
+				};
+				
+				document.getElementById(resultId).style.display = "block";
+			};
+		</script>
 	</body>
 </html>
