@@ -169,13 +169,14 @@ input {
 textarea {
     resize: none;
     margin-bottom: 20px;
+    max-width: 100%;
 }
 
 select {
     margin-bottom: 20px;
 }
 
-button {
+button, #submit {
     background-color: #412318;
     color: #f3d4ba;
     margin: 20px 5px;
@@ -185,6 +186,12 @@ button {
     font-family: "Lexend", sans-serif;
     font-size: 1.25em;
     cursor: pointer;
+}
+
+#submit {
+    margin: 0px 5px;
+    padding: 10px 30px;
+    font-size: 1.1em;
 }
 
 /* End Inline */
@@ -217,9 +224,6 @@ button {
     nav li {
         border-radius: 50px;
     }
-    textarea {
-        max-width: 100%;
-    }
     #gallery-container {
         overflow-y: scroll;
     }
@@ -232,6 +236,9 @@ button {
     button {
         width: 100%;
         display: block;
+    }
+    #submit {
+        width: 100%;
     }
 }
 
