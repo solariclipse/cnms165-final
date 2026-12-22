@@ -221,8 +221,19 @@ button, #submit {
     p {
         width: 100%;
     }
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 100%;
+        margin: 10px auto;
+    }
     nav li {
         border-radius: 50px;
+        cursor: pointer;
+    }
+    .nav-text {
+        display: none;
     }
     #gallery-container {
         overflow-y: scroll;
